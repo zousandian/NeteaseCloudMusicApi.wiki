@@ -533,7 +533,7 @@
 `POST http://music.163.com/weapi/song/enhance/player/url?csrf_token=`
 
 #### 参数
- __id__: 歌单 ID   
+ __ids__: 歌曲 ID 数组  
  __br__: 比特率，320000  
  __csrf_token__: 非关键操作，值可为空  
 
